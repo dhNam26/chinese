@@ -1,0 +1,27 @@
+{
+  "name": "hanzi-learning-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch dev.js",
+    "test:api": "node tests-api.mjs",
+    "build": "esbuild app.jsx --bundle --minify --outfile=dist/app.js",
+    "prestart": "npm run build"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3"
+  }
+}
